@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+:root {
+  --blue-color: hsl(185, 75%, 39%);
+  --navy-color: hsl(229, 23%, 23%);
+  --gray-color: hsl(227, 10%, 46%);
+  --light-gray:hsl(225, 10%, 92%) ; 
+}
+body {
+  background-color: var(--blue-color);
+  background-image: url(../images/bg-pattern-top.svg);
+  background-position: left;
+  background-repeat: no-repeat;
+  background-size: 50%;
+  font-family: sans-serif;
+  text-transform: capitalize;
+  /* background-image: url(../images/bg-pattern-bottom.svg)
+    ;
+    background-position: bottom;
+    background-repeat: no-repeat;
+    background-size:  50%; */
+}
+.container {
+  background-color: #fff;
+  box-shadow: 0 0px 20px 5px rgb(118 118 118 / 80%);
+  margin: 100px auto;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-radius: 15px;
+  height: max-content;
+
+  /* align-items: center; */
+  /* justify-content: center; */
+}
+.container .top-div {
+  display: grid;
+  grid-template-rows: 1fr 0.5fr;
+  text-align: center;
+}
+.container .top-div .bg {
+  background-image: url(../images/bg-pattern-card.svg);
+  background-size: cover;
+  border-radius: 15px 15px 0 0;
+  position: relative;
+  height: 20vh;
+}
+.container .top-div img {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  position: absolute;
+  margin: 0px auto;
+  top: 38%;
+  left: 50%;
+  transform: translate(-50% , -50%);
+  border: 5px solid #fff;
+}
+.container .middle-div {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  align-items: center;
+  position: relative;
+}
+.container .middle-div::after {
+  content: "";
+  width: 98%;
+  position: absolute;
+  top: 100%;
+  margin-top: 20px;
+  border: 0.2px solid var(--light-gray);
+}
+.container .middle-div .details {
+   display: flex;
+   flex-direction: column;
+   gap: 15px;
+}
+.container .middle-div .details .personal {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.container .middle-div .details .personal h3 {
+  color: var(--navy-color);
+}
+.container .middle-div .details .personal span,
+.container .middle-div .details .address p {
+  color: var(--gray-color);
+}
+
+.container .bottom-div {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  text-align: center;
+  padding: 30px;
+}
+.container .bottom-div div span {
+  color: var(--navy-color);
+  font-weight: bolder;
+}
+.container .bottom-div div h5 {
+  color: var(--gray-color);
+  font-weight: lighter;
+}
+
+/* @media (min-width:375px)  and (max-width:767px){
+   .container .top-div img {
+    left: auto;
+   }
+} */
